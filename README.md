@@ -1,6 +1,11 @@
 NayzoApiDocBundle
 ==================
 
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+> It was a 2016-2017 fork of NelmioApiDocBundle 2.x for Symfony 2.3, and it does not run on any supported version of PHP or Symfony.
+> For new projects, use [NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle), which generates OpenAPI 3 documentation for Symfony 6.4, 7 and 8.
+
 The **NayzoApiDocBundle** bundle is an enhanced version of the NelmioApiDocBundle bundle to generate a decent documentation
 for your APIs.
 
